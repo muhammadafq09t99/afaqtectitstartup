@@ -1,0 +1,114 @@
+/* ==========================================================================
+   Startup 2 (Colorlib) — Bootstrap 5 Clone
+   Custom CSS kept to an absolute minimum — only what Bootstrap 5
+   utility classes cannot express (font import, hero background image,
+   a couple of hover/shape treatments, and the countdown/testimonial dots).
+   ========================================================================== */
+
+:root {
+  --brand: #FE6257;      /* Startup2 signature coral/red accent */
+  --brand-dark: #1A1A2E; /* dark navy used for headings / dark sections */
+}
+
+body {
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  color: #4A4A5A;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand,
+.fw-heading {
+  font-family: 'Poppins', 'Nunito', sans-serif;
+}
+
+/* Bootstrap primary color override to match reference brand color */
+.btn-primary,
+.bg-primary {
+  background-color: var(--brand) !important;
+  border-color: var(--brand) !important;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #e5493e !important;
+  border-color: #e5493e !important;
+}
+.btn-outline-primary {
+  color: var(--brand) !important;
+  border-color: var(--brand) !important;
+}
+.btn-outline-primary:hover {
+  background-color: var(--brand) !important;
+  color: #fff !important;
+}
+.text-primary { color: var(--brand) !important; }
+.link-primary { color: var(--brand) !important; }
+
+/* Hero section background image (can't be done with utilities alone) */
+.hero-section {
+  background:
+    linear-gradient(120deg, rgba(26,26,46,0.92) 0%, rgba(26,26,46,0.75) 55%, rgba(254,98,87,0.35) 100%),
+    url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  min-height: 90vh;
+}
+
+/* Soft rounded blob shape behind hero art */
+.hero-shape {
+  border-radius: 42% 58% 65% 35% / 45% 40% 60% 55%;
+  overflow: hidden;
+}
+
+/* Section number / eyebrow pill underline accent */
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 3px;
+  background: var(--brand);
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Feature icon circles */
+.icon-circle {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+}
+
+/* Card lift on hover — a small interaction Bootstrap doesn't provide */
+.hover-lift {
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 1rem 2rem rgba(26,26,46,.12) !important;
+}
+
+/* Testimonial carousel indicator dots (override Bootstrap's default bars) */
+.testimonial-carousel .carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #d8d8e2;
+  opacity: 1;
+}
+.testimonial-carousel .carousel-indicators .active {
+  background-color: var(--brand);
+}
+
+/* Counter section dark background pattern */
+.stats-section {
+  background-color: var(--brand-dark);
+}
+
+/* Footer newsletter input focus ring to match brand */
+.footer-dark {
+  background-color: #14141f;
+}
+
+/* Sticky navbar shadow only after scroll (toggled by JS) */
+.navbar.scrolled {
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.08);
+}

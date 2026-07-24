@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Afaq Tech — Startup &amp; Digital Agency</title>
+  <meta name="description" content="Afaqtech — By using Bootstrap 5 " />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS (minimal, see comments inside) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top py-3" style="background-color: rgba(26,26,46,0.85); backdrop-filter: blur(6px);">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="#home">Afaq<span class="text-primary">Tech</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 text-center">
+        <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#team">Team</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link px-3" href="#blog">Blog</a></li>
+        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+          <a href="#contact" class="btn btn-primary rounded-pill px-4">Get Started</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header id="home" class="hero-section d-flex align-items-center text-white">
+  <div class="container py-5" style="margin-top: 76px;">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6">
+        <span class="badge rounded-pill bg-primary bg-opacity-25 border border-primary text-white px-3 py-2 mb-3">
+          <i class="bi bi-rocket-takeoff me-1"></i> Welcome to AfaqTech
+        </span>
+        <h1 class="display-4 fw-bold mb-3">We build digital products that grow your startup</h1>
+        <p class="lead text-white-50 mb-4">
+          AfaqTech helps ambitious founders design, build and launch beautiful web experiences —
+          from the first sketch to the final deploy.
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#contact" class="btn btn-primary btn-lg rounded-pill px-4">Start a Project</a>
+          <a href="#about" class="btn btn-outline-light btn-lg rounded-pill px-4">
+            <i class="bi bi-play-circle me-1"></i> Learn More
+          </a>
+        </div>
+        <div class="d-flex align-items-center gap-4 mt-5">
+          <div>
+            <h3 class="fw-bold mb-0 text-primary">4.9/5<i class="bi bi-star-fill fs-6 ms-1"></i></h3>
+            <small class="text-white-50">Client rating</small>
+          </div>
+          <div class="vr text-white-50"></div>
+          <div>
+            <h3 class="fw-bold mb-0">120+</h3>
+            <small class="text-white-50">Projects delivered</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="hero-shape shadow-lg">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" class="img-fluid w-100" alt="Team collaborating">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ FEATURES STRIP ============ -->
+<section class="py-5 bg-white border-bottom">
+  <div class="container">
+    <div class="row g-4 text-center text-md-start">
+      <div class="col-md-4">
+        <div class="d-flex align-items-center gap-3">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle flex-shrink-0">
+            <i class="bi bi-lightning-charge"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold mb-1">Fast Delivery</h6>
+            <p class="small text-secondary mb-0">Launch in weeks, not months.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex align-items-center gap-3">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle flex-shrink-0">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold mb-1">Reliable Support</h6>
+            <p class="small text-secondary mb-0">24/7 dedicated assistance.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="d-flex align-items-center gap-3">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle flex-shrink-0">
+            <i class="bi bi-graph-up-arrow"></i>
+          </div>
+          <div>
+            <h6 class="fw-bold mb-1">Proven Results</h6>
+            <p class="small text-secondary mb-0">Data-driven growth strategy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="py-5 py-lg-6 bg-light">
+  <div class="container py-4">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6">
+        <div class="row g-3">
+          <div class="col-6">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=500&q=80" class="img-fluid rounded-4 shadow-sm mt-4" alt="Working on laptop">
+          </div>
+          <div class="col-6">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=500&q=80" class="img-fluid rounded-4 shadow-sm" alt="Team meeting">
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <p class="text-primary fw-bold eyebrow text-uppercase small mb-2">About AfaqTech</p>
+        <h2 class="fw-bold mb-3">A team obsessed with helping startups succeed online</h2>
+        <p class="text-secondary mb-4">
+          We combine strategy, design and engineering to help founders turn an idea into a
+          product people love. Every project starts with understanding your users, not just your brand.
+        </p>
+        <ul class="list-unstyled mb-4">
+          <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Dedicated project manager for every client</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Transparent pricing, no hidden costs</li>
+          <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Post-launch support &amp; maintenance</li>
+        </ul>
+        <a href="#services" class="btn btn-primary rounded-pill px-4">Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="py-5 py-lg-6">
+  <div class="container py-4">
+    <div class="text-center mx-auto mb-5" style="max-width:600px;">
+      <p class="text-primary fw-bold text-uppercase small mb-2">What We Do</p>
+      <h2 class="fw-bold">Services built for growing startups</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4 hover-lift">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle mb-3">
+            <i class="bi bi-code-slash"></i>
+          </div>
+          <h5 class="fw-bold">Web Development</h5>
+          <p class="text-secondary mb-0">Custom, scalable websites and web apps built with modern frameworks.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4 hover-lift">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle mb-3">
+            <i class="bi bi-palette"></i>
+          </div>
+          <h5 class="fw-bold">UI/UX Design</h5>
+          <p class="text-secondary mb-0">Interfaces that are intuitive, on-brand, and delightful to use.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4 hover-lift">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle mb-3">
+            <i class="bi bi-phone"></i>
+          </div>
+          <h5 class="fw-bold">Mobile Apps</h5>
+          <p class="text-secondary mb-0">Native and cross-platform apps for iOS and Android.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4 hover-lift">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle mb-3">
+            <i class="bi bi-megaphone"></i>
+          </div>
+          <h5 class="fw-bold">Digital Marketing</h5>
+          <p class="text-secondary mb-0">SEO, content, and paid campaigns that bring qualified traffic.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4 hover-lift">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle mb-3">
+            <i class="bi bi-bar-chart"></i>
+          </div>
+          <h5 class="fw-bold">Product Strategy</h5>
+          <p class="text-secondary mb-0">Roadmaps and validation so you build the right thing first.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4 hover-lift">
+          <div class="icon-circle bg-primary bg-opacity-10 text-primary rounded-circle mb-3">
+            <i class="bi bi-life-preserver"></i>
+          </div>
+          <h5 class="fw-bold">Support &amp; Maintenance</h5>
+          <p class="text-secondary mb-0">Ongoing monitoring, updates and performance tuning.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS / COUNTER ============ -->
+<section class="stats-section py-5 text-white">
+  <div class="container py-4">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-lg-3">
+        <h2 class="fw-bold text-primary mb-0">120+</h2>
+        <p class="text-white-50 mb-0">Projects Completed</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h2 class="fw-bold text-primary mb-0">98%</h2>
+        <p class="text-white-50 mb-0">Client Satisfaction</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h2 class="fw-bold text-primary mb-0">50</h2>
+        <p class="text-white-50 mb-0">Team Members</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h2 class="fw-bold text-primary mb-0">10</h2>
+        <p class="text-white-50 mb-0">Years Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section id="portfolio" class="py-5 py-lg-6">
+  <div class="container py-4">
+    <div class="text-center mx-auto mb-5" style="max-width:600px;">
+      <p class="text-primary fw-bold text-uppercase small mb-2">Our Work </p>
+      <h2 class="fw-bold">Recent projects we're proud of</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow-sm overflow-hidden hover-lift">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Analytics dashboard project">
+          <div class="card-body">
+            <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Web App</span>
+            <h5 class="card-title fw-bold">Fintech Dashboard</h5>
+            <p class="card-text text-secondary small">A real-time analytics dashboard for a payments startup.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow-sm overflow-hidden hover-lift">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="E-commerce project">
+          <div class="card-body">
+            <span class="badge bg-primary bg-opacity-10 text-primary mb-2">E-commerce</span>
+            <h5 class="card-title fw-bold">Retail Storefront</h5>
+            <p class="card-text text-secondary small">A conversion-focused online store for a DTC brand.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow-sm overflow-hidden hover-lift">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Mobile app project">
+          <div class="card-body">
+            <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Mobile</span>
+            <h5 class="card-title fw-bold">Fitness Companion</h5>
+            <p class="card-text text-secondary small">A cross-platform habit tracking app with 50k+ downloads.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section id="team" class="py-5 py-lg-6 bg-light">
+  <div class="container py-4">
+    <div class="text-center mx-auto mb-5" style="max-width:600px;">
+      <p class="text-primary fw-bold text-uppercase small mb-2">Our Team</p>
+      <h2 class="fw-bold">Meet the people behind Nexora</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 hover-lift">
+          <img src="profile-pic.png" class="rounded-circle mx-auto mb-3" style="width:110px;height:110px;object-fit:cover;" alt="Amara Chen">
+          <h6 class="fw-bold mb-0">Muhammad Afaq</h6>
+          <small class="text-secondary d-block mb-2">Founder &amp; CEO</small>
+          <div class="d-flex justify-content-center gap-2">
+            <a href="#" class="text-secondary" aria-label="Amara Chen LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-secondary" aria-label="Amara Chen Twitter"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 hover-lift">
+          <img src="Snapchat-1262006168.jpg" class="rounded-circle mx-auto mb-3" style="width:110px;height:110px;object-fit:cover;" alt="Diego Ramirez">
+          <h6 class="fw-bold mb-0">Tahir Ali Orakzai</h6>
+          <small class="text-secondary d-block mb-2">Lead Designer</small>
+          <div class="d-flex justify-content-center gap-2">
+            <a href="#" class="text-secondary" aria-label="Diego Ramirez LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-secondary" aria-label="Diego Ramirez Dribbble"><i class="bi bi-dribbble"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 hover-lift">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.KlY3vV5f0QkE7Jod2yvclQHaFj?r=0&pid=Api&h=220&P=0" class="rounded-circle mx-auto mb-3" style="width:110px;height:110px;object-fit:cover;" alt="Priya Nair">
+          <h6 class="fw-bold mb-0">Imran Khan</h6>
+          <small class="text-secondary d-block mb-2">Engineering Lead</small>
+          <div class="d-flex justify-content-center gap-2">
+            <a href="#" class="text-secondary" aria-label="Priya Nair LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-secondary" aria-label="Priya Nair GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="card border-0 shadow-sm text-center p-3 hover-lift">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.ThzJfSekAEJsFCF53svwIAHaFj?r=0&pid=Api&h=220&P=0" class="rounded-circle mx-auto mb-3" style="width:110px;height:110px;object-fit:cover;" alt="Ethan Brooks">
+          <h6 class="fw-bold mb-0">Imran Khan Niazi</h6>
+          <small class="text-secondary d-block mb-2">Marketing Lead</small>
+          <div class="d-flex justify-content-center gap-2">
+            <a href="#" class="text-secondary" aria-label="Ethan Brooks LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-secondary" aria-label="Ethan Brooks Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section id="pricing" class="py-5 py-lg-6">
+  <div class="container py-4">
+    <div class="text-center mx-auto mb-5" style="max-width:600px;">
+      <p class="text-primary fw-bold text-uppercase small mb-2">Pricing</p>
+      <h2 class="fw-bold">Simple plans for every stage</h2>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <h6 class="text-uppercase text-secondary fw-bold">Starter</h6>
+          <h2 class="fw-bold my-2">$29<span class="fs-6 text-secondary fw-normal">/mo</span></h2>
+          <p class="text-secondary small mb-4">For solo founders validating an idea.</p>
+          <ul class="list-unstyled mb-4">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>1 landing page</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Basic SEO setup</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Email support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-primary rounded-pill mt-auto">Choose Plan</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-lg p-4 border border-primary border-2 position-relative">
+          <span class="badge bg-primary position-absolute top-0 start-50 translate-middle rounded-pill px-3 py-2">Most Popular</span>
+          <h6 class="text-uppercase text-secondary fw-bold">Growth</h6>
+          <h2 class="fw-bold my-2">$79<span class="fs-6 text-secondary fw-normal">/mo</span></h2>
+          <p class="text-secondary small mb-4">For startups ready to scale their presence.</p>
+          <ul class="list-unstyled mb-4">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Up to 5 pages</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Advanced SEO &amp; analytics</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Priority support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary rounded-pill mt-auto">Choose Plan</a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <h6 class="text-uppercase text-secondary fw-bold">Enterprise</h6>
+          <h2 class="fw-bold my-2">$199<span class="fs-6 text-secondary fw-normal">/mo</span></h2>
+          <p class="text-secondary small mb-4">For teams that need a full product build.</p>
+          <ul class="list-unstyled mb-4">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Unlimited pages</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Dedicated project manager</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>24/7 phone support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-primary rounded-pill mt-auto">Choose Plan</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="py-5 py-lg-6 bg-light">
+  <div class="container py-4">
+    <div class="text-center mx-auto mb-5" style="max-width:600px;">
+      <p class="text-primary fw-bold text-uppercase small mb-2">Testimonials</p>
+      <h2 class="fw-bold">What our clients say</h2>
+    </div>
+    <div id="testimonialCarousel" class="carousel slide testimonial-carousel" data-bs-ride="carousel">
+      <div class="carousel-inner text-center mx-auto" style="max-width:700px;">
+        <div class="carousel-item active">
+          <i class="bi bi-quote fs-1 text-primary"></i>
+          <p class="fs-5 fst-italic mb-4">"AfaqTech took our rough idea and turned it into a product our users genuinely love. Communication was clear from day one."</p>
+          <h6 class="fw-bold mb-0">Muhammad Sajjad</h6>
+          <small class="text-secondary">Founder, IBH</small>
+        </div>
+        <div class="carousel-item">
+          <i class="bi bi-quote fs-1 text-primary"></i>
+          <p class="fs-5 fst-italic mb-4">"The team delivered ahead of schedule and the design quality exceeded what we expected for the budget."</p>
+          <h6 class="fw-bold mb-0">Asif&Brothers</h6>
+          <small class="text-secondary">co founders AKR</small>
+        </div>
+        <div class="carousel-item">
+          <i class="bi bi-quote fs-1 text-primary"></i>
+          <p class="fs-5 fst-italic mb-4">"Working with AfaqTech felt like having an in-house team. They understood our users better than we did."</p>
+          <h6 class="fw-bold mb-0">Muhammad Tahir</h6>
+          <small class="text-secondary">Product Lead, Farewell</small>
+        </div>
+      </div>
+      <div class="carousel-indicators position-relative mt-4">
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section id="blog" class="py-5 py-lg-6">
+  <div class="container py-4">
+    <div class="text-center mx-auto mb-5" style="max-width:600px;">
+      <p class="text-primary fw-bold text-uppercase small mb-2">Blog</p>
+      <h2 class="fw-bold">Latest insights &amp; news</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden hover-lift">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Startup planning meeting">
+          <div class="card-body">
+            <small class="text-secondary"><i class="bi bi-calendar3 me-1"></i>June 12, 2026</small>
+            <h5 class="card-title fw-bold mt-2">5 Things Every Founder Should Know Before Building an MVP</h5>
+            <a href="#" class="fw-semibold text-decoration-none">Read more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden hover-lift">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Team design review">
+          <div class="card-body">
+            <small class="text-secondary"><i class="bi bi-calendar3 me-1"></i>May 28, 2026</small>
+            <h5 class="card-title fw-bold mt-2">Why Design Systems Matter for Early-Stage Startups</h5>
+            <a href="#" class="fw-semibold text-decoration-none">Read more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm overflow-hidden hover-lift">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Growth chart on screen">
+          <div class="card-body">
+            <small class="text-secondary"><i class="bi bi-calendar3 me-1"></i>May 14, 2026</small>
+            <h5 class="card-title fw-bold mt-2">A Practical Guide to Startup Growth Marketing</h5>
+            <a href="#" class="fw-semibold text-decoration-none">Read more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="py-5 bg-primary bg-opacity-10">
+  <div class="container py-4 text-center">
+    <h2 class="fw-bold mb-3">Ready to build something great?</h2>
+    <p class="text-secondary mb-4 mx-auto" style="max-width:500px;">
+      Tell us about your project and we'll get back to you within one business day.
+    </p>
+    <a href="#contact" class="btn btn-primary btn-lg rounded-pill px-5">Get in Touch</a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="py-5 py-lg-6">
+  <div class="container py-4">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <p class="text-primary fw-bold text-uppercase small mb-2">Contact Us</p>
+        <h2 class="fw-bold mb-3">Let's talk about your project</h2>
+        <p class="text-secondary mb-4">Have a question or a project in mind? Fill out the form or reach us directly.</p>
+        <ul class="list-unstyled">
+          <li class="d-flex align-items-center mb-3">
+            <i class="bi bi-geo-alt-fill text-primary fs-5 me-3"></i>
+            <span>Hazar University Mansehra </span>
+          </li>
+          <li class="d-flex align-items-center mb-3">
+            <i class="bi bi-envelope-fill text-primary fs-5 me-3"></i>
+            <span>afaqk7743@gmail.com</span>
+          </li>
+          <li class="d-flex align-items-center mb-3">
+            <i class="bi bi-telephone-fill text-primary fs-5 me-3"></i>
+            <span>+92 327-6007712</span>
+          </li>
+        </ul>
+        <div class="ratio ratio-4x3 rounded-4 overflow-hidden shadow-sm">
+          <iframe src="https://www.google.com/maps?q=Hazara+University+Mansehra,+Dhodial,+Mansehra,+Khyber+Pakhtunkhwa,+Pakistan&output=embed" style="border:0;" allowfullscreen loading="lazy" title="Office location map"></iframe>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="card border-0 shadow-sm p-4 p-lg-5">
+          <div id="formSuccess" class="alert alert-success d-none" role="alert">
+            Thanks! Your message has been sent — we'll be in touch soon.
+          </div>
+          <form class="needs-validation row g-3" novalidate>
+            <div class="col-md-6">
+              <label for="fname" class="form-label">First name</label>
+              <input type="text" class="form-control" id="fname" required>
+              <div class="invalid-feedback">Please enter your first name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="lname" class="form-label">Last name</label>
+              <input type="text" class="form-control" id="lname" required>
+              <div class="invalid-feedback">Please enter your last name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required>
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="phone" class="form-label">Phone</label>
+              <input type="tel" class="form-control" id="phone">
+            </div>
+            <div class="col-12">
+              <label for="subject" class="form-label">Subject</label>
+              <select class="form-select" id="subject" required>
+                <option value="" selected disabled>Choose a topic</option>
+                <option>Web Development</option>
+                <option>UI/UX Design</option>
+                <option>Mobile App</option>
+                <option>Other</option>
+              </select>
+              <div class="invalid-feedback">Please choose a subject.</div>
+            </div>
+            <div class="col-12">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="4" required></textarea>
+              <div class="invalid-feedback">Please enter a message.</div>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-primary rounded-pill px-4" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer-dark text-white pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h4 class="fw-bold mb-3">Afaq<span class="text-primary">Tech</span></h4>
+        <p class="text-white-50">
+          A digital agency helping startups design, build and launch products people love.
+        </p>
+        <div class="d-flex gap-2">
+          <a href="https://www.tiktok.com/@afaqkhan9t99?_r=1&_t=ZS-98IW5TPOVPD" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Tiktok"><i class="bi bi-tiktok"></i></a>
+          <a href="#" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="https://www.instagram.com/af.aq8282?igsh=MWs0dXIxdThjNW5lcw==" class="btn btn-sm btn-outline-light rounded-circle" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/muhammad-afaq-789420380?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn btn-sm btn-outline-light rounded-circle" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="fw-bold mb-3">Company</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#about" class="link-light link-opacity-75 text-decoration-none">About</a></li>
+          <li class="mb-2"><a href="#team" class="link-light link-opacity-75 text-decoration-none">Team</a></li>
+          <li class="mb-2"><a href="#blog" class="link-light link-opacity-75 text-decoration-none">Blog</a></li>
+          <li class="mb-2"><a href="#contact" class="link-light link-opacity-75 text-decoration-none">Careers</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="fw-bold mb-3">Services</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#services" class="link-light link-opacity-75 text-decoration-none">Web Development</a></li>
+          <li class="mb-2"><a href="#services" class="link-light link-opacity-75 text-decoration-none">UI/UX Design</a></li>
+          <li class="mb-2"><a href="#services" class="link-light link-opacity-75 text-decoration-none">Mobile Apps</a></li>
+          <li class="mb-2"><a href="#pricing" class="link-light link-opacity-75 text-decoration-none">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="fw-bold mb-3">Newsletter</h6>
+        <p class="text-white-50 small">Get product updates and startup tips in your inbox.</p>
+        <form class="d-flex gap-2" onsubmit="return false;">
+          <input type="email" class="form-control" placeholder="Your email" aria-label="Your email">
+          <button class="btn btn-primary flex-shrink-0" type="submit" aria-label="Subscribe to newsletter" title="Subscribe to newsletter">
+            <i class="bi bi-send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center">
+      <small class="text-white-50">&copy; 2026 Nexora. All rights reserved.</small>
+      
+  </div>
+</footer>
+
+<!-- Bootstrap 5 JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
